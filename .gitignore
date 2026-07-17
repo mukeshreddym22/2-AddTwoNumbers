@@ -1,0 +1,8 @@
+# Java build output
+out/
+build/
+*.class
+
+# IDE-local state
+.idea/
+.DS_Store
